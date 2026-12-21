@@ -86,25 +86,19 @@ erDiagram
 
 
 
-\## Proprietari attuali (Query 1)
-
+## Proprietari attuali (Query 1)
 
 
 | targa | modello | cognome | nome | dataIniziale |
-
 | :--- | :--- | :--- | :--- | :--- |
-
 | AB123CD | Panda | Rossi | Mario | 2023-02-16 |
-
 | EF456GH | Golf | Rossi | Mario | 2018-05-20 |
-
 | EF456GH | Golf | Bianchi | Laura | 2018-05-20 |
-
 | GH789LM | Clio | Verdi | Giuseppe | 2020-09-01 |
 
 
 
-\## Perché la chiave di `Proprieta` è stata corretta
+## Perché la chiave di `Proprieta` è stata corretta
 
 
 
