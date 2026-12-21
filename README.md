@@ -1,8 +1,8 @@
-\# Database Motorizzazione
+# Database Motorizzazione
 
 
 
-\## Schema logico del database
+## Schema logico del database
 
 
 
